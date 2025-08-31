@@ -1,0 +1,23 @@
+<h2 *ngIf="!!error; else content"> {{error}}</h2>
+  <ng-template #content>
+    <div class="todos-container">
+      <h2 class="todos-title"> Todo lists </h2>
+      <div class="todos-input-wrapper">
+        <input class='input' type="text" placeholder="Add new todo list name..." [(ngModel)]="todoTitle"/>
+        <button (click)="addTodoHandler()" class="button">+</button>
+      </div>
+      <div class="todos-lists">
+        <tl-todo
+          *ngFor="let todo of todos$ | async"
+          [todo]="todo"
+          (removeTodoEvent)="removeTodo($event)"
+          (editTodoEvent)="editTodo($event)"
+        >
+
+        </tl-todo>
+      </div>
+    </div>
+  </ng-template>
+
+
+

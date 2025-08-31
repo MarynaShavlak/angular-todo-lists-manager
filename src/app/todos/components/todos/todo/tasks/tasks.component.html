@@ -1,0 +1,18 @@
+<input
+  class="input"
+  type="text"
+  placeholder="Add new task..."
+  [(ngModel)]="taskTitle"
+  (keyup.enter)="addTaskHandler()"  />
+<div class="tasks-list">
+  <tl-task
+    [task]="task"
+    *ngFor="let task of tasks$ | async; odd as isOdd; even as isEven;"
+    (removeTaskEvent)="removeTask($event)"
+    (changeTaskEvent) = "changeTask($event)"
+    [isEven]="isEven"
+
+  ></tl-task>
+</div>
+
+

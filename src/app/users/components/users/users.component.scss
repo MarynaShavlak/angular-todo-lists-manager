@@ -1,0 +1,22 @@
+.user-card {
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 8px;
+  background-color: #FFF6BD;
+  color: #49444C;
+  transition: background-color 300ms ease-in-out, color 300ms ease-in-out;
+  &:hover {
+    background-color: #9C89B8;
+    color: #fff;
+  }
+}
+.users-list {
+  display: flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin: 20px 0;
+}
+.btn-list {
+  display: flex;
+  gap:10px;
+}

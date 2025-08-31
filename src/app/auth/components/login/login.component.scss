@@ -1,0 +1,59 @@
+.error {
+  color: #FF9494;
+  margin-top: 10px;
+}
+.login-form {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+}
+
+.form-wrapper {
+  margin: 0 auto;
+  width:300px;
+
+  label {
+    color: #9C89B8;
+  }
+  h2{
+    text-align: center;
+  }
+
+  button {
+    background-color: #9C89B8;
+    color:#fff;
+    border-color: #9C89B8;
+
+    &:hover {
+     color: #9C89B8;
+      background-color:#fff;
+
+    }
+  }
+}
+
+.ng-pristine:not(form).input {
+  border:1px solid #9C89B8;
+
+}
+
+.remember-label {
+  display: flex;
+  gap:10px;
+  align-items: center;
+}
+
+//.inputError {
+//  border:2px solid #b20808;
+//  background-color: rgba(178,8,8,0.17);
+//  border-radius: 2px;
+//}
+//
+//.inputSuccess {
+//  border:2px solid #37a800;
+//  background-color: rgb(182,227,158);
+//  border-radius: 2px;
+//}
+
+

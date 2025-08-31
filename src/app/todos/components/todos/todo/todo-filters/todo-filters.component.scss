@@ -1,0 +1,19 @@
+.btn-box {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:10px;
+}
+
+.filter-btn {
+  border-color: #9C89B8 ;
+  &:hover{
+    background-color: #9C89B8 ;
+  }
+  }
+
+.active-filter-button {
+  background-color: #9C89B8 ;
+  color: #fff;
+}

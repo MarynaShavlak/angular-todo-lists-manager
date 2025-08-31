@@ -1,0 +1,21 @@
+<div class="task-box">
+  <div class="task-content" [ngClass]="{'completed': task.status ===  taskStatusEnum.completed}">
+    <tl-checkbox
+      [checked]="task.status === taskStatusEnum.completed"
+      [id]="'task-'+task.id"
+      [color]="taskColor"
+      [ngStyle]="{ color: taskColor}"
+      (checkedChange)="changeTaskStatusHandler($event)"
+    ></tl-checkbox>
+
+
+<!--    <input  type="checkbox" (click)="changeTaskStatusHandler($event)" [checked] ="task.status ===  taskStatusEnum.completed"/>-->
+    <input type="text" *ngIf="isEditMode; else content" [(ngModel)]="newTitle"  (blur)="editTaskTitleHandler()"/>
+    <ng-template #content>
+      <p (dblclick)="activateEditModeHandler()" class="task-text"  [ngClass]="{ 'even-task': isEven, 'odd-task': !isEven }" >{{task.title}}</p>
+    </ng-template>
+
+  </div>
+
+  <button (click)="removeTaskHandler()" class="button remove-btn">-</button>
+</div>

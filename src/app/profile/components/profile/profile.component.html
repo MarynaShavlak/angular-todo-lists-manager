@@ -1,0 +1,7 @@
+<button (click)="backToUsersHandler()">Back to all users </button>
+<!--Example with routerLink without program navigation-->
+<!--<button [routerLink]="['/users'] ">Back to all users </button>-->
+<div *ngIf="profile$ | async as profile">
+  <b>{{profile.fullName}}</b>
+  <p>{{profile.aboutMe}}</p>
+</div>

@@ -1,0 +1,25 @@
+<div class="checkbox-input-wrapper">
+  <div class="cbx">
+    <input
+      [id]="id"
+      type="checkbox"
+      [checked]="checked"
+      (click)="toggleChecked()"
+      [ngStyle]="{'border-color': color}"
+    />
+    <label [for]="id"></label>
+    <svg width="15" height="14" viewBox="0 0 15 14" fill="none">
+      <path d="M2 8.36364L6.23077 12L13 2" [attr.stroke]="checked ? '#fff' : 'transparent'"></path>
+    </svg>
+  </div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <defs>
+      <filter [attr.id]="'goo-'+id">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"></feGaussianBlur>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -7" result="'goo-'+id"></feColorMatrix>
+        <feBlend in="SourceGraphic" [attr.in2]="'goo-'+id"></feBlend>
+      </filter>
+    </defs>
+  </svg>
+</div>

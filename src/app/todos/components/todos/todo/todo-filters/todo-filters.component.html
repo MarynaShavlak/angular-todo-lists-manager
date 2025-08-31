@@ -1,0 +1,5 @@
+<ul class="btn-box">
+  <li class="button filter-btn " (click)="changeFilterHandler('all')" [ngClass]="{'active-filter-button': filter==='all'}">All</li>
+  <li class="button filter-btn " (click)="changeFilterHandler('active')" [ngClass]="{'active-filter-button': filter==='active'}">Active</li>
+  <li class="button filter-btn " (click)="changeFilterHandler('completed')" [ngClass]="{'active-filter-button': filter==='completed'}">Completed</li>
+</ul>

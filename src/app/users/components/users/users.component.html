@@ -1,0 +1,9 @@
+  <div  class="users-list">
+     <a *ngFor="let user of users$ | async" [routerLink]="['/profile', user.id]" class="user-card">{{user.name }}</a>
+  </div>
+  <div class="btn-list">
+    <button [routerLink]="['/users']" [queryParams]="{ page: 1 }" class="button">To First users page</button>
+    <button (click)="showNextUsersHandler()" class="button">Show next users</button>
+  </div>
+
+

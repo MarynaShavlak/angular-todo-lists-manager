@@ -1,0 +1,17 @@
+<div *ngIf="notification$ | async as notify">
+  <div class="notification">
+    <div
+      class="notification-item"
+      [ngClass]="{
+        'notification-item--success': notify.severity === 'success',
+        'notification-item--error': notify.severity === 'error',
+        'notification-item--warning': notify.severity === 'warning',
+        'notification-item--info': notify.severity === 'info'
+      }"
+    >
+      {{ notify.message }}
+      <button (click)="closeNotification()" class="close-btn">×</button>
+    </div>
+  </div>
+</div>
+

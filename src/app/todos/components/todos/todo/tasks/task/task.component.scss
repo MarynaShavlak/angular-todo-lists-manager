@@ -1,0 +1,43 @@
+.task-content {
+  display: flex;
+  gap:5px;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:10px;
+}
+
+.completed {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+.task-text {
+  background-color: #FFC8DD;
+  padding: 8px;
+  border-radius: 8px;
+  color: #49444C;
+  display: flex;
+  flex-grow: 1;
+  width:150px;
+}
+
+.remove-btn {
+  width:24px;
+  height:24px;
+
+}
+
+.task-text.even-task {
+  background-color: #FFF6BD;
+}
+
+.task-text.odd-task {
+  background-color: #FFC8DD;
+}
+

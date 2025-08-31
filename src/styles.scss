@@ -1,0 +1,101 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+  box-sizing: border-box;
+  //color: #49444C;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  padding:0;
+}
+ul {
+  list-style-type: none;
+}
+
+.button {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #FFC8DD;
+  justify-content: center;
+  align-items: center;
+  display:flex;
+  cursor: pointer;
+  color: #49444C;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px;
+  text-decoration: none;
+  outline: 0;
+  transition: color .15s ease-in-out, background-color .15s ease-in-out;
+  &:hover {
+    background-color: #FFC8DD ;
+    border: 1px solid #FFC8DD;
+    color: #ffffff;
+  }
+}
+.activeButton {
+  background-color: #FFC8DD ;
+  border: 1px solid #FFC8DD;
+  color: #ffffff;
+}
+
+.ng-valid[required], .ng-valid.required  {
+  border:2px solid #CEEDC7;
+  background-color: #ddf1d6;
+  border-radius: 8px;
+}
+
+.ng-invalid:not(form)  {
+  border:2px solid #FF9494;
+  background-color: rgba(255, 148, 148,0.17);
+  border-radius: 8px;
+}
+
+input[type="text"].ng-pristine:not(form),
+input[type="password"].ng-pristine:not(form)  {
+  border:1px solid #FFC8DD;
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 8px;
+  width:100%;
+}
+
+.input {
+  border:1px solid #FFC8DD;
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 8px;
+  width:100%;
+}
+
+
+// Loader
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 3px solid #FFF;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+.loader::after {
+  content: '';
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #FF3D00;
+  width: 16px;
+  height: 16px;
+  transform: translate(-50%, 50%);
+  border-radius: 50%;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

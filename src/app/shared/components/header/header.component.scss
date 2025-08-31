@@ -1,0 +1,18 @@
+.logout-button {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  border-color:  #9C89B8;
+  color:#9C89B8;
+  &:hover{
+    background-color: #9C89B8;
+    color: #fff
+  }
+
+}
+
+.app-title {
+  text-align:center;
+  color: #49444C;
+  font-size: 50px;
+}

@@ -1,0 +1,7 @@
+<nav class="nav">
+  <a class="button" routerLink="/" routerLinkActive="activeButton" [routerLinkActiveOptions]="{exact: true}">Home</a>
+  <a class="button" routerLink="/login" routerLinkActive="activeButton">Login</a>
+  <a class="button" routerLink="/users" routerLinkActive="activeButton" *ngIf="isAuth$ | async">Users</a>
+  <a class="button" routerLink="/todos" routerLinkActive="activeButton" *ngIf="isAuth$ | async">Todos</a>
+
+</nav>

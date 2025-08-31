@@ -1,0 +1,50 @@
+<div class="form-wrapper">
+  <form [formGroup]="loginForm" (ngSubmit)="onLoginSubmit()" class="login-form">
+    <h2>Sign in Form</h2>
+    <div>
+      <label for="email">Email: </label>
+      <input
+        id="email"
+        class="input"
+        type="text"
+        formControlName="email"
+        required />
+      <!--      [ngClass]="{-->
+      <!--      inputError: email!.invalid && (email!.dirty || email!.touched),-->
+      <!--      inputSuccess: email!.valid-->
+      <!--      }"-->
+
+      <div *ngIf="email!.invalid && (email!.dirty || email!.touched)" class="error">
+        <div *ngIf="email!.errors?.['required']">Email is required.</div>
+        <div *ngIf="email!.errors?.['pattern']">Email incorrect pattern.</div>
+      </div>
+    </div>
+    <div>
+      <label for="password">Password: </label>
+      <input id="password" type="password" formControlName="password" required class="input">
+      <div *ngIf="password!.invalid && (password!.dirty || password!.touched)" class="error">
+        <div *ngIf="password!.errors?.['required']">Password is required.</div>
+        <div *ngIf="password!.errors?.['minlength']">Password must be at least 3 characters long.</div>
+      </div>
+    </div>
+
+<!--      <label class="remember-label"><input type="checkbox" formControlName="rememberMe"> Remember me</label>-->
+
+    <label class="remember-label">
+      <tl-checkbox
+        [checked]="rememberMe"
+        [color]="'#9C89B8'"
+        [ngStyle]="{'color': '#9C89B8'}"
+        (checkedChange)="loginForm.get('rememberMe')!.setValue($event)"
+      ></tl-checkbox>
+      Remember me
+    </label>
+
+
+
+    <button [disabled]="loginForm.invalid" type="submit" class="button">Sign in</button>
+  </form>
+</div>
+
+
+
